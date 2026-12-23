@@ -34,4 +34,4 @@ CREATE TABLE IF NOT EXISTS articles (
   CONSTRAINT fk_article_categorie FOREIGN KEY (categorie_id) REFERENCES categories(id) ON DELETE CASCADE,
   CONSTRAINT fk_article_auteur FOREIGN KEY (auteur_id) REFERENCES auteurs(id) ON DELETE CASCADE
 );
-4.3. Critères de réussite
+
